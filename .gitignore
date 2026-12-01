@@ -127,3 +127,7 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Added by repository standards
+.ipynb_checkpoints/
+.DS_Store
